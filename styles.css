@@ -1,0 +1,85 @@
+/* Reset default styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header styles */
+header {
+    background-color: #232;
+    color: darkred;
+    padding: 20px;
+    text-align: center;}
+
+/* Heading styles */
+h1 {
+    margin: 0;}
+
+h2 {
+    margin: 4px 0;}
+
+h3 {
+    margin: 2px 0;}
+
+/* Navigation styles */
+nav {
+    background-color: #232;
+    padding: 10px 0; /
+}
+
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0 15px;}
+
+/* Link styles */
+a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+    display: block;
+}
+
+a:hover {
+    background-color: #555;
+    border-radius: 5px;
+}
+
+/* Main content styles */
+main {
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Section styles */
+section {
+    margin-bottom: 30px;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Paragraph styles */
+p {
+    color: darkred;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Footer styles */
+footer {
+    /* Footer styles */
+    footer {
+        background-color: #f250f0f0;
+        text-align: center;
+        padding: 10px;
+        color: #666;
+    }}
